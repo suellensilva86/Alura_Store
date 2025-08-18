@@ -24,7 +24,7 @@ As bibliotecas principais utilizadas neste projeto são:
 
 1. Clone este repositório:
    ```bash
-   git clone <url-do-repositorio>
+   git clone <https://github.com/suellensilva86/Alura_Store>
    ```
 2. Instale as dependências necessárias:
    ```bash
@@ -37,8 +37,8 @@ As bibliotecas principais utilizadas neste projeto são:
 
 ## 📈 Resultados Esperados
 
-- Identificação do faturamento total da base de vendas.
-- Distribuição das vendas por categoria de produto.
+- Identificação do faturamento total da base de vendas de cada loja.
+- Distribuição das vendas por categoria de produto e produtos mais vendidos de cada loja.
 - Visualizações gráficas para facilitar a interpretação dos resultados.
 
 ## 📌 Observações
