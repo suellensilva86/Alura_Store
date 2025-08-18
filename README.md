@@ -1,4 +1,7 @@
-# 📊 Análise de Vendas
+
+# Alura_Store
+
+## 📊 Análise de Vendas
 
 Este repositório contém um notebook de análise de dados de vendas, explorando o faturamento total e o desempenho das categorias de produtos. O objetivo é gerar insights úteis para apoiar decisões estratégicas de negócio.
 
